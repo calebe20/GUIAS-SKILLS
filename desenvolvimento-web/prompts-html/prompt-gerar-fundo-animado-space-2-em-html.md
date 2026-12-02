@@ -1,4 +1,4 @@
-# Prompt — Melhorar fundo Space 2 (HTML autoexecutável)
+# Prompt para gerar um fundo animado Space 2 em HTML autoexecutável
 
 Copie e cole este prompt para gerar novos fundos de teste.
 

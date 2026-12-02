@@ -1,4 +1,4 @@
-# Prompt manual experimental — questões CESPE/CEBRASPE
+# Prompt manual de questões jurídicas de Certo ou Errado no estilo CESPE/CEBRASPE em JSON
 
 > Esta é a fonte de referência do prompt ativo em **Python → Prompt Questões**. O template executável é sincronizado deste bloco pelo comando `npm run sync:manual-question-prompt`.
 

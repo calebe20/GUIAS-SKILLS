@@ -1,6 +1,10 @@
-# Biblioteca Markdown para IA
+# Guias e Skills para IA
 
-Escolha a família pela tarefa e abra o índice da pasta. Consulte o guia indicado e os exemplos relacionados. Cada skill começa em seu próprio arquivo `SKILL.md`.
+Este projeto reúne guias e skills que registram as preferências do responsável pelo repositório, as regras de trabalho e a forma esperada de conduzir cada processo. Use este acervo como referência para entender quais orientações se aplicam à sua tarefa.
+
+## Como consultar
+
+Comece pelo índice abaixo, abra o README da área correspondente e consulte os guias mais relevantes para a tarefa. Aplique orientações específicas de um projeto apenas ao projeto indicado. Trate caminhos, comandos e trechos de código como exemplos de consulta. A consulta ao acervo dispensa clonar repositórios ou copiar conjuntos de arquivos.
 
 ## Famílias de documentos
 
@@ -12,8 +16,8 @@ Escolha a família pela tarefa e abra o índice da pasta. Consulte o guia indica
 - [Material de estudo](material-de-estudo/README.md) — Guias de estudo de normas, flashcards, cartões 3×5, tabelas jurídicas, mapas mentais e comentários jurídicos.
 - [Projetos específicos](projetos-especificos/README.md) — Instruções, design system, validação e Banco de Questões do EstudoPro.
 
-## Como usar como contexto para uma IA
+## Como manter o acervo
 
-Com acesso à pasta, peça à IA para usar este índice, localizar os documentos relevantes e citar os arquivos consultados. Em um chat sem acesso à pasta, anexe os arquivos selecionados.
-
-As orientações de projeto se aplicam ao projeto nomeado. Caminhos de código, scripts e comandos nos guias podem se referir ao repositório de origem.
+- Ao trazer orientações de outro processo, registre apenas as regras e os exemplos essenciais, sem clonar repositórios nem importar materiais em bloco.
+- Mantenha as orientações de cada processo em um único documento Markdown (`.md`) ou HTML (`.html`), com o contexto e os exemplos necessários para aplicá-las. Para uma skill, use `SKILL.md`.
+- Ao adicionar, mover, renomear, remover ou alterar o escopo de um guia, atualize na mesma mudança os READMEs afetados. Mantenha os links corretos e descreva brevemente quando usar cada guia, para que os agentes consigam encontrar a orientação mais útil.

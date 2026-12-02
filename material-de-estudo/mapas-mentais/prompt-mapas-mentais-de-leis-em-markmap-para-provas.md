@@ -1,4 +1,4 @@
-# Prompt para mapa mental de lei para provas
+# Prompt de mapas mentais de leis em Markmap para revisão de provas
 
 Transforme o texto legal que eu enviar em um mapa mental curto, em português do Brasil, para revisar antes da prova. Se faltar o texto, peça o trecho.
 

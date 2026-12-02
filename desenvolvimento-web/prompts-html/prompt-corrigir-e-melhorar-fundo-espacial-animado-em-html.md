@@ -1,4 +1,4 @@
-# Prompt — Melhorar o HTML que eu colar (versão completa)
+# Prompt para corrigir e melhorar um fundo espacial animado existente em HTML
 
 Copie **tudo** abaixo da linha `---` e cole em qualquer IA. Depois, **substitua** o bloco `[COLE SEU HTML AQUI]` pelo seu arquivo.
 

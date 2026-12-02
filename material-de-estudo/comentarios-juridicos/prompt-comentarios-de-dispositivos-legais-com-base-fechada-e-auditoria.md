@@ -1,4 +1,4 @@
-PROMPT FINAL — COMENTÁRIOS JURÍDICOS COM BASE FECHADA E AUDITÁVEL
+# Prompt de comentários de dispositivos legais com base fechada e auditoria
 
 # 0. Prioridade máxima e função
 

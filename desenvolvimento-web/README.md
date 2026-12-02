@@ -116,6 +116,6 @@ React, Next.js, APIs Node.js, design de interface, Tailwind, Radix UI e prompts 
 
 ## Prompts para gerar e revisar HTML
 
-- [Prompt para criar componentes visuais espaciais](prompts-html/criar-componentes-espaciais.md)
-- [Prompt para criar um fundo espacial em HTML](prompts-html/criar-fundo-espacial.md)
-- [Prompt para revisar e melhorar um HTML existente](prompts-html/melhorar-html-existente.md)
+- [Prompt para catalogar e gerar componentes espaciais reutilizáveis em HTML](prompts-html/prompt-gerar-componentes-espaciais-reutilizaveis-em-html.md)
+- [Prompt para gerar um fundo animado Space 2 em HTML autoexecutável](prompts-html/prompt-gerar-fundo-animado-space-2-em-html.md)
+- [Prompt para corrigir e melhorar um fundo espacial animado existente em HTML](prompts-html/prompt-corrigir-e-melhorar-fundo-espacial-animado-em-html.md)

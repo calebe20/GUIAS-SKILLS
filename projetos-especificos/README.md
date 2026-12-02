@@ -20,5 +20,5 @@ Instruções, design system, validação e Banco de Questões do EstudoPro.
 - [canonicalComponents.ts.md](estudopro/banco-de-questoes/fontes/canonicalComponents.ts.md)
 - [manualQuestionPromptTemplate.ts.md](estudopro/banco-de-questoes/fontes/manualQuestionPromptTemplate.ts.md)
 - [Mapa operacional do Banco de Questões](estudopro/banco-de-questoes/mapa-operacional.md)
-- [Prompt manual para questões CESPE/CEBRASPE](estudopro/banco-de-questoes/prompt-questoes-cespe-cebraspe.md)
+- [Prompt manual de questões jurídicas de Certo ou Errado no estilo CESPE/CEBRASPE em JSON](estudopro/banco-de-questoes/prompt-manual-questoes-juridicas-certo-ou-errado-cespe-cebraspe-em-json.md)
 - [questionGenerationPrompt.ts.md](estudopro/banco-de-questoes/fontes/questionGenerationPrompt.ts.md)

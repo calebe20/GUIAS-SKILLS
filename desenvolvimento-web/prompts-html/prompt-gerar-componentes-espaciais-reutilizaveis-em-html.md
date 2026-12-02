@@ -1,3 +1,5 @@
+# Prompt para catalogar e gerar componentes espaciais reutilizáveis em HTML
+
 START — copie da linha START até a linha END (inclusive) e cole na IA
 
 Você vai criar VÁRIOS componentes visuais espaciais para uma biblioteca de peças reutilizáveis. NÃO são fundos completos — cada peça é isolada e será combinada com outras depois.
